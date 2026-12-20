@@ -1,0 +1,8 @@
+{
+  "schemaFile": "http://localhost:8080/v3/api-docs",
+  "apiFile": "./lib/api/emptyApi.ts",
+  "apiImport": "emptySplitApi",
+  "outputFile": "./lib/api/generatedApi.ts",
+  "exportName": "generatedApi",
+  "hooks": true
+}

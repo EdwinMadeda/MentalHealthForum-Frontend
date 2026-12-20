@@ -1,0 +1,5 @@
+permissions:
+  '@reduxjs/toolkit':
+    skills: false
+  esbuild:
+    build: true

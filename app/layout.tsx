@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Nunito_Sans, DM_Sans } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { cn } from "@/lib/utils";
+import StoreProvider from "./StoreProvider";
 
 const dmSansHeading = DM_Sans({subsets:['latin'],variable:'--font-heading'});
 
@@ -25,7 +26,9 @@ export default function RootLayout({
       className={cn("antialiased", fontMono.variable, "font-sans", nunitoSans.variable, dmSansHeading.variable)}
     >
       <body>
-        <ThemeProvider>{children}</ThemeProvider>
+        <StoreProvider>
+           <ThemeProvider>{children}</ThemeProvider>
+        </StoreProvider>
       </body>
     </html>
   )
